@@ -1,0 +1,3 @@
+@echo off
+echo Starting Knowledge Graph MCP Server...
+python E:\mcp_proj\knowledge_graph_server.py
